@@ -1,0 +1,8 @@
+{
+  "name": "Cricket Scorer & Commentary",
+  "description": "An offline gully cricket scoring app with a real-time scoreboard, custom customizable players, automatic text-to-speech commentary, and built-in voice commentary recording.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
